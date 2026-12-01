@@ -1,0 +1,78 @@
+{
+  "admin_password": "Kamol",
+  "anime": {
+    "2": {
+      "name": "Hentay",
+      "photo": "AgACAgIAAxkBAAIDMWsO-3i1H9IC7C5TnII1dm-QOU6WAAIKJ2sbBjt4SPfckKZkaQhMAQADAgADeQADPQQ",
+      "seasons": {
+        "1": {
+          "1": "BAACAgIAAxkBAAIDP2sO_HChDr7FkANaXFIJjvMGxxDYAAIHEwAC8SpQStJGA19hJK36PQQ",
+          "2": "BAACAgIAAxkBAAIDQWsO_HgQXB9qukBrC8EPPCMVKTp8AAIIEwAC8SpQSj0bOOAsdB5GPQQ",
+          "3": "BAACAgIAAxkBAAIDQ2sO_IETJ8P_iD2kFMQBccIYKP4JAAIJEwAC8SpQSr4ySrwAAXrOyj0E",
+          "4": "BAACAgIAAxkBAAIDRWsO_InKDwAB29G-7rwNNbckEcXMQAACChMAAvEqUEoVO4Iek0-5nz0E"
+        }
+      },
+      "premium": false,
+      "total_episodes": 1,
+      "searches": 2
+    },
+    "4": {
+      "name": "O'zga dunyoda garem",
+      "photo": "AgACAgIAAxkBAAIDX2sO_oIr1EqIFCg0u5Iliv__ucemAAIgJ2sbBjt4SLB-1tBqaRu7AQADAgADeQADPQQ",
+      "seasons": {
+        "1": {}
+      },
+      "premium": false,
+      "total_episodes": 4
+    },
+    "5": {
+      "name": "Qizlar hujumi (2017)",
+      "photo": "AgACAgIAAxkBAAIDZ2sO_63az61cBY_6dgMCw8G7-4v9AAIxJ2sbBjt4SKTdYNM5xXSwAQADAgADeQADPQQ",
+      "seasons": {
+        "1": {
+          "1": "BAACAgIAAxkBAAIDb2sO__bUhgABZGCXWEJSP7oxiQb4yQACExYAAl-VcEsXRLhr6i7xEz0E",
+          "2": "BAACAgIAAxkBAAIDcWsO__w23moyXY-gxtzP3bNegP0XAAIYFgACX5VwS3WC7DDx9Ts6PQQ",
+          "3": "BAACAgIAAxkBAAIDc2sPAAEC3UKYtxG_bh8wFlAUoMbCPgACIRYAAl-VcEs6gYhvkvn5Kz0E",
+          "4": "BAACAgIAAxkBAAIDdWsPAAEHpgmZCC519ha4u_j-JxlMKAACIhYAAl-VcEuXfDObbUT1-T0E"
+        }
+      },
+      "premium": false,
+      "total_episodes": 4,
+      "searches": 1
+    },
+    "6": {
+      "name": "Uning mayin lablari",
+      "photo": "AgACAgIAAxkBAAIDg2sPAnvJL1eR_QYUlV9zG1oll_nRAAJJJ2sbBjt4SDdSQ3RwhWiBAQADAgADeQADPQQ",
+      "seasons": {
+        "1": {
+          "1": "BAACAgIAAxkBAAIDjGsPAsfYMyCqUTXz7Q-rh3638oOgAAJPGwAC55m5SpUzEz8Y1LG9PQQ",
+          "2": "BAACAgIAAxkBAAIDi2sPAsda3rSMMMimqa1crp9T0H3PAAJTGwAC55m5SqJtm2eYnG-RPQQ"
+        }
+      },
+      "premium": false,
+      "total_episodes": 1,
+      "searches": 1
+    }
+  },
+  "post_channel": "-1005798795563",
+  "post_channel_link": "https://t.me/Hentay_uuz",
+  "premium": {
+    "plans": [
+      {
+        "title": "1 oy",
+        "price": 30000
+      },
+      {
+        "title": "2 oy",
+        "price": 50000
+      },
+      {
+        "title": "3 oy",
+        "price": 70000
+      }
+    ],
+    "discount": 50,
+    "admin_link": "https://t.me/Kamoldin282010"
+  },
+  "premium_users": {}
+}
